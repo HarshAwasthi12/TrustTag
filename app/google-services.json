@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "819110040557",
+    "firebase_url": "https://trusttag-8fba3-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "trusttag-8fba3",
+    "storage_bucket": "trusttag-8fba3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:819110040557:android:968c79747e9ca371a8cde4",
+        "android_client_info": {
+          "package_name": "com.trusttag.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCa5cL0WeEfXryS-VxiHo8SBso69Wdrn9M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
